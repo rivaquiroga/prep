@@ -78,7 +78,7 @@ Haz clic en el botón "Get started". Te aparecerá una tabla con opciones de pla
 
 <p align="center">
 
-![](img/posit-cloud_inicio.png)
+<img src="img/posit-cloud_inicio.png" width="600"/>
 
 </p>
 
@@ -88,7 +88,7 @@ En el plan "Cloud Free", haz clic en "Learn more". Este plan es gratuito e inclu
 
 <p align="center">
 
-![](img/posit-cloud_free.png)
+<img src="img/posit-cloud_free.png" width="600"/>
 
 </p>
 
@@ -96,7 +96,7 @@ Y en la pantalla siguiente, haz clic en "Sign up".
 
 <p align="center">
 
-![](img/posit-cloud_sign-up.png)
+<img src="img/posit-cloud_sign-up.png" width="600"/>
 
 </p>
 
@@ -104,7 +104,7 @@ En la pantalla siguiente te pedirá que completes los datos de registro. Tambié
 
 <p align="center">
 
-![](img/posit-cloud_login.png)
+<img src="img/posit-cloud_login.png" width="600"/>
 
 </p>
 
